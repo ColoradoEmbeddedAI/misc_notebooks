@@ -1,9 +1,9 @@
-Requires setup 1A (setup v2)
+Requires setup [1A](https://github.com/ColoradoEmbeddedAI/setup/blob/main/parts/1A-python-notebooks.md) ([setup v2](https://github.com/ColoradoEmbeddedAI/setup))
 
 # misc_notebooks
 
 Jupyter notebooks used in lecture. They are designed for Google Colab; local
-Jupyter also works. Setup part 1A (Python notebooks) covers both.
+Jupyter also works. Setup part [1A (Python notebooks)](https://github.com/ColoradoEmbeddedAI/setup/blob/main/parts/1A-python-notebooks.md) covers both.
 
 | Notebook | Topic |
 |---|---|
